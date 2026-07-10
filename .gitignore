@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+next-env.d.ts
+# Local dev database fallback (when not on the /data volume)
+.m9db
+*.pglite
+*.pglite-*
+# Build artifacts (never committed, never shown to clients)
+out
+.turbo
+# Platform boot marker (never committed, never shown to clients)
+.m9-ready
